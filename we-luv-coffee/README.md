@@ -6,9 +6,9 @@
 
 | หน้าแรก (Home) | เกี่ยวกับเรา (About Us) |
 | :---: | :---: |
-| ![Home](01-home.jpeg) | ![About Us](02-about.jpeg) |
+| ![Home](01-home.jpg) | ![About Us](02-about.jpg) |
 
 | เมนูสินค้า (Our Menu) | บทความ (Blog) |
 | :---: | :---: |
-| ![Our Menu](03-menu.jpeg) | ![Blog](04-blog.jpeg) |
+| ![Our Menu](03-menu.jpg) | ![Blog](04-blog.jpg) |
 ```[cite: 37, 38, 39, 40]
